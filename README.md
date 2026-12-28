@@ -15,9 +15,17 @@ Smart Utility Tools brings 281 daily tools together in one Android app — PDF, 
 - Works offline
 - Your files stay on your device
 
+## Screenshots
+
+<img src="screenshots/screenshot-1.jpg" alt="Smart Utility Tools screenshot 1" width="200"> <img src="screenshots/screenshot-2.jpg" alt="Smart Utility Tools screenshot 2" width="200"> <img src="screenshots/screenshot-3.jpg" alt="Smart Utility Tools screenshot 3" width="200"> <img src="screenshots/screenshot-4.jpg" alt="Smart Utility Tools screenshot 4" width="200"> <img src="screenshots/screenshot-5.jpg" alt="Smart Utility Tools screenshot 5" width="200">
+
 ## Download
 
 Download the latest APK from the [Releases](../../releases) page of this repository.
+
+## Privacy Policy
+
+Read our [Privacy Policy](privacy-policy.html).
 
 ## Developer
 
